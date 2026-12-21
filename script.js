@@ -1,12 +1,14 @@
 let input1 = prompt("Enter the first number:");  
 let input2 = prompt("Enter the second number:");
 
-let x = input1.concat(input2);
+let x = number(input1)
+let y = number(input2)
 
-if(input1 | input2 != const(input1)||const(input2)){
+if(input1.trim() === "" || input2.trim() === "" || isNaN(num1) || isNaN(num2)){
 	alert(`Invalid input. Please enter a valid number.`);
 }
 else{
+	let sum = x + y
 	alert(`The sum of ${input1} and ${input2} is  ${x}`);
 }
 
