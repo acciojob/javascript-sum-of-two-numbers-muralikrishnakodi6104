@@ -1,14 +1,14 @@
-let input1 = prompt("Enter the first number:");  
-let input2 = prompt("Enter the second number:"); 
+var input1 = prompt("Enter the first number:");  
+var input2 = prompt("Enter the second number:"); 
 
-let x = Number(input1)
-let y = Number(input2)
+var x = Number(input1)
+var y = Number(input2)
 
-if(input1.trim() === "" || input2.trim() === "" || isNaN(num1) || isNaN(num2)){
+if(input1.trim() === "" || input2.trim() === "" || isNaN(x) || isNaN(y)){
 	alert(`Invalid input. Please enter a valid number.`);
 }
 else{
-	let sum = x + y
+	var sum = x + y
 	alert(`The sum of ${x} and ${y} is  ${sum}`);
 }
 
