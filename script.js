@@ -9,7 +9,7 @@ if(input1.trim() === "" || input2.trim() === "" || isNaN(num1) || isNaN(num2)){
 }
 else{
 	let sum = x + y
-	alert(`The sum of ${input1} and ${input2} is  ${x}`);
+	alert(`The sum of ${x} and ${y} is  ${sum}`);
 }
 
 
